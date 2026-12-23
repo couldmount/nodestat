@@ -1,4 +1,4 @@
-module github.com/morzhanov/nodestat
+module github.com/couldmount/nodestat
 
 go 1.21.3
 
